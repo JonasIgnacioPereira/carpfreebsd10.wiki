@@ -9,10 +9,7 @@ carp_load=”YES”
 root@master:~ # kldload carp
 
 **3.:** Depois de inicializado o serviço, confirmaremos se ele esta ativo através do comando kldstat:
-
 root@master:~ # kldstat
-Id	Refs	Address	Size		Name
-2	1	0xc180c000	ba74	carp.ko
 
 **Configuração Servidor Master:**
 
