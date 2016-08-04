@@ -8,7 +8,7 @@ carp_load=”YES”
 **2.:** Após ativarmos o suporte em tempo de inicialização deveremos carregar o módulo CARP:
 root@master:~ # kldload carp
 
-**3.:** Depois de inicializado o serviço, confirmaremos se ele esta ativo através do comando kldstat:
+**3.:** Depois de inicializado o serviço carp.ko, confirmaremos se ele esta ativo através do comando kldstat:
 root@master:~ # kldstat
 
 **Configuração Servidor Master:**
