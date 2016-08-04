@@ -12,7 +12,6 @@ root@master:~ # kldload carp
 
 root@master:~ # kldstat
 Id	Refs	Address	Size		Name
-1	3	0xc0400000	140bd98	kernel
 2	1	0xc180c000	ba74	carp.ko
 
 **Configuração Servidor Master:**
