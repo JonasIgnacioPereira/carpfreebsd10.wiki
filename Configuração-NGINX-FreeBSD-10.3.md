@@ -1,7 +1,9 @@
 **1.:** Para que possamos realizar a instalação do Nginx iremos efetuar o download do pacote pré-compilado através do comando pkg:
+
 root@master:~ # pkg install nginx
 
 **2.:** Após instalarmos o servidor web Nginx iremos habilitar o serviço para ser inicializado automaticamente através do comando sysrc:
+
 root@master:~ # sysrc nginx_enable=”YES”
 
 **OBS:** Ao digitar o comando acima será setado no arquivo rc.conf que fica armazenado no diretório /etc a variável nginx_enable=”YES”.
