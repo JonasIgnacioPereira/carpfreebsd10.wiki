@@ -3,12 +3,15 @@
 **Configuração em ambos os servidores (master/backup):**
 
 **1.:** Primeiramente deveremos ativar o suporte em tempo de inicialização para CARP, adicionando uma entrada para o módulo do kernel carp.ko em /boot/loader.conf:
+
 carp_load=”YES”
 
 **2.:** Após ativarmos o suporte em tempo de inicialização deveremos carregar o módulo CARP:
+
 root@master:~ # kldload carp
 
 **3.:** Depois de inicializado o serviço carp.ko, confirmaremos se ele esta ativo através do comando kldstat:
+
 root@master:~ # kldstat
 
 **Configuração Servidor Master:**
